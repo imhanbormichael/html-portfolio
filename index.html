@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A website about me Michael.">
+    <meta content="Michael's Website.org" property="og:title" />
+    <meta property="og:type" content="website" />
+    <title>Michael's Website</title>
+</head>
+<body>
+    <style>
+        
+        @media screen and (min-width:980px) {
+            body {
+            text-align: center;
+            max-width: 40%;
+            margin-left: 380px;
+            }
+            
+        }
+        @media screen and (min-width:700px) {
+            body {
+            text-align: center;
+            max-width: 40%;
+            margin-left: 300px;
+            }
+            
+        }
+        ul li a {
+            transition: 1s;
+        }
+        ul li a:hover {
+            text-decoration: none;
+            color: blue;
+            background-color: #fcf1f1;
+        }
+        .tiktok {
+            transition: 1s;
+        }
+        .tiktok:hover {
+            text-decoration: none;
+            color: blue;
+            background-color: #fcf1f1;
+        }
+        
+        .me {
+            position: relative;
+            transition: opacity 0.5s ease;
+        }
+        .sike {
+            position: absolute;
+            text-align: center;
+            width: 40%;
+            height: auto;
+        }
+        
+        .me:hover {
+            cursor: pointer;
+            opacity: 0;
+        }
+        .me:active {
+            opacity: 0;
+            transform: scale(0);
+        }
+        
+        .sis {
+            background-color: #fcf1f1;
+        }
+        span {
+            position: relative;
+            animation: point 1s ease 3s infinite alternate both; /*  animation: name duration timing-function delay iteration-count direction fill-mode; */
+            text-decoration: none;
+        }
+        @keyframes point{
+            from{left: 0px;}
+            to{left:10px}
+        }
+
+    </style>
+    <div>
+    <h1>Welcome to my (Michael's) Website</h1>
+    <h2 class="sike">Sike😁😛</h2>
+    <img class="me" src="./assets/WIN_20240112_16_01_28_Pro.jpg" alt="Michael's Photo" style="width:200px;height:auto;">
+    <h5 style="margin-top: 0%;">Yep.... that's me. You're probably wondering how i got here🙄</h5>
+    <ul>
+        <li><a href="./public/about.html">About Me </a><span>👈</span></li>
+        <li><a href="./public/projects.html">My Projects</a></li>
+        <li><a href="./public/contact.html">Contact Me</a></li>
+    </ul>
+
+<p>Welcome to my personal website! Here, you'll find information about me, my projects, and how to get in touch. Feel free to explore and learn more about what I do!</p>
+<p>Stay tuned for updates and new content!</p>
+
+<br><br><br><br>
+    <div class="sis" style="text-align: center; font-size: x-small;">
+    <h1>Pls Subcribe🥺</h1>
+    <p>My sister runs a small food business. Kindly support her by following her on instagram and tiktok😊</p>
+    <img style="width: 60px; text-align: center;" src="./assets/WhatsApp Image 2025-10-15 at 17.42.12_cf838641.jpg" alt="cindelicious_bites-logo">
+    <ul style="font-size: small;">
+        <li>Instagram <img style="width: 35px;" src="./assets/IG logo.webp" >: <a href="https://www.instagram.com/cindelicious_bites/?utm_source=qr&igsh=MWNrcGc4ejV6M3dq#">click here</a></li><br><br>
+        <l1>Tiktok<img style="width: 20px;" src="./assets/tiktok logo.webp" >: <a class="tiktok" href="https://www.tiktok.com/@cindelicious_bites?_t=ZS-90Zd83vdFxA&_r=1">click here </a></l1>
+    </ul>
+    </div>
+    
+    <footer style="text-align: center; background-color: grey;">
+        <p>&copy; 2025 Michael's Website. All rights reserved.</p>
+    </footer>
+    </div>
+</body>
+</html>
